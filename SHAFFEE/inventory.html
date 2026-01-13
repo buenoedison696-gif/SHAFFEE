@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHAFFEE Categories</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #1e1e1e;
+      color: #fff;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      justify-content: center;
+      height: 80px;
+      position: sticky;
+      top: 0;
+      background: rgba(20, 40, 80, 0.6);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+      z-index: 999;
+    }
+
+    .navbar-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 1600px;
+      padding: 0 2rem;
+    }
+
+    .navbar-logo {
+      font-size: 2rem;
+      font-weight: 600;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .navbar-menu {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar-menu li a {
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 1.3rem;
+      font-weight: 500;
+      padding: 3px 20px;
+      border: 2px solid transparent;
+      transition: all 0.3s ease;
+    }
+
+    .navbar-menu li a:hover {
+      color: rgb(73, 180, 215);
+      background: rgba(188, 212, 229, 0.8);
+      border-color: #b0d4d6;
+    }
+
+    /* Hamburger icon */
+    .hamburger {
+      display: none;
+      font-size: 2rem;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    /* CATEGORIES GRID */
+    .categories {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 40px 20px;
+      flex-wrap: wrap;
+    }
+
+    .choicecard {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      width: 180px;
+      height: 180px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s, background 0.3s;
+      text-align: center;
+      cursor: pointer;
+      color: #fff;
+    }
+
+    .choicecard:hover {
+      transform: translateY(-5px);
+      background: rgba(245, 193, 108, 0.1);
+    }
+
+    .choicecard i {
+      font-size: 60px;
+      margin-bottom: 15px;
+      color: #f5c16c;
+    }
+
+    .itemname {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    a.choicelink {
+      text-decoration: none;
+    }
+
+    /* RESPONSIVE NAVBAR */
+    @media (max-width: 900px) {
+      .navbar-menu {
+        position: absolute;
+        top: 80px;
+        right: 0;
+        background: rgba(20, 40, 80, 0.9);
+        flex-direction: column;
+        width: 220px;
+        display: none;
+        border-radius: 0 0 10px 10px;
+        padding: 1rem 0;
+      }
+
+      .navbar-menu.active {
+        display: flex;
+      }
+
+      .navbar-menu li {
+        margin: 10px 0;
+        text-align: center;
+      }
+
+      .hamburger {
+        display: block;
+      }
+    }
+
+    @media(max-width: 500px) {
+      .categories {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-logo">SHAFFEE</a>
+
+      <!-- Hamburger -->
+      <div class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <ul class="navbar-menu">
+        <li><a href="inventory.html">Inventory</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- CATEGORIES -->
+  <div class="categories">
+    <a href="Frozens.html" class="choicelink">
+      <div class="choicecard">
+        <i class="fa-solid fa-snowflake"></i>
+        <h2 class="itemname">FROZENS</h2>
+      </div>
+    </a>
+
+    <a href="Drinks.html" class="choicelink">
+      <div class="choicecard">
+        <i class="fa-solid fa-mug-saucer"></i>
+        <h2 class="itemname">DRINKS</h2>
+      </div>
+    </a>
+  </div>
+
+  <h5 style="text-align: center;">MORE MENU COMING SOON !!</h5>
+
+  <!-- JS for Hamburger -->
+  <script src="script.js">
+  </script>
+
+</body>
+</html>
